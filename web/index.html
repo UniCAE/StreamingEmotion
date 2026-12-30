@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>观微</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/review.css">
+</head>
+<body class="home">
+  <header>
+    <div class="shell head">
+      <button id="brand" title="回到首页"><img src="/assets/mark.svg" width="30" height="30" alt=""><h1>观微</h1></button>
+      <div id="source" class="live"><span id="filename"></span><button id="change">更换</button><button id="nextDemo" hidden>下一段示例</button></div>
+      <div class="spacer"></div>
+      <button id="run" class="live" data-state="wait"><i></i><b id="runLabel"></b></button>
+      <div class="spacer"></div>
+      <span class="light" id="health">加载模型</span>
+      <span class="perf"><span id="fps">— FPS</span> <span id="ms">— ms</span></span>
+      <div class="recordTools live">
+        <button id="recordPage" class="plain" aria-haspopup="dialog"><i></i>录制</button>
+        <div id="recording" hidden>
+          <span id="recordTime">00:00</span>
+          <button id="pauseRecording">暂停</button>
+          <button id="stopRecording">停止录制</button>
+        </div>
+        <a id="lastMovie" hidden>保存上次录像</a>
+      </div>
+      <div class="menu live">
+        <button class="plain" id="more" data-icon="more" aria-haspopup="menu" aria-expanded="false">更多</button>
+        <div id="moreMenu" role="menu" hidden>
+          <button role="menuitem" id="review" data-icon="history">逐帧回放</button>
+          <button role="menuitem" id="annotate" data-icon="pen">记下我的感受</button>
+          <button role="menuitem" id="records" data-icon="list">全部线索</button>
+          <button role="menuitem" id="export" data-icon="export">导出记录</button>
+        </div>
+      </div>
+      <label id="language" title="界面语言"><span data-icon="globe"></span><select id="ui" aria-label="界面语言"><option value="zh" lang="zh">中文</option><option value="en" lang="en">English</option></select></label>
+      <button class="plain square" id="guide" title="使用说明" aria-label="使用说明" data-icon="help"></button>
+      <button class="plain square" id="settings" title="设置" aria-label="设置" data-icon="gear"></button>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="welcome">
+      <h2>听懂一句话背后的情绪</h2>
+      <p>结合表情、动作、语气和前后对话，实时告诉你这句话流露了什么，以及为什么这样判断。</p>
+      <div class="entries">
+        <button id="camera" data-icon="camera"><b>打开摄像头</b></button>
+        <button id="file" data-icon="upload"><b>选择视频</b></button>
+      </div>
+      <section id="demos" aria-labelledby="demoTitle" hidden>
+        <div class="demoHead"><h3 id="demoTitle">直接看示例</h3><span>从一眼就能看出来的，到要仔细听的</span></div>
+        <div id="demoList"></div>
+      </section>
+      <button id="lab" data-icon="message">只想试一句话？打字也行</button>
+    </section>
+    <input id="picker" type="file" accept="video/*,.mkv,.mov,.m4v" hidden>
+    <div id="workspace" hidden>
+      <p id="demoNote" hidden></p>
+      <div class="overview">
+        <section class="panel mainpanel" aria-label="视频画面">
+          <div class="stage" id="stage">
+            <div id="viewport"><video id="video" playsinline preload="auto"></video></div>
+            <canvas id="overlay"></canvas>
+            <button id="bigPlay" title="播放" aria-label="播放" data-icon="play"></button>
+            <div id="captions"></div>
+            <div id="standby" hidden>
+              <strong id="cameraTitle"></strong>
+              <p id="cameraHint"></p>
+              <div><button id="start">继续分析</button><button id="restart" hidden>清空重来</button><button id="replayTake" hidden>回放刚才的画面</button></div>
+            </div>
+            <div class="player">
+              <button id="play" title="播放" aria-label="播放" data-icon="play"></button>
+              <button id="volume" title="静音" aria-label="静音" data-icon="volume"></button>
+              <time id="position">00:00</time>
+              <input type="range" min="0" max="1000" step="1" value="0" id="seek" aria-label="播放位置">
+              <time id="duration">00:00</time>
+              <button id="focusArea" title="点一下某个人的脸，画面会放大并跟着这个人" data-icon="focus"><span>跟随一人</span></button>
+              <button id="cc" title="实时字幕" aria-label="实时字幕" data-icon="cc"></button>
+              <button id="full" title="全屏" aria-label="全屏" data-icon="full"></button>
+            </div>
+          </div>
+        </section>
+        <section class="panel now" id="now" aria-label="此刻的情绪">
+          <div class="hero">
+            <div class="nowHead"><span id="subject"></span><span class="spacer"></span><span id="phase"></span></div>
+            <div id="fusedTags"></div>
+            <p id="why"></p>
+            <blockquote id="quote" hidden></blockquote>
+            <p id="uncertainty" hidden></p>
+          </div>
+          <div id="wheelView" role="group" aria-label="情绪轮">
+            <div class="chartInner">
+              <canvas id="wheel" aria-label="情绪词的愉悦度与激活度坐标"></canvas>
+              <div class="lanes">
+                <div class="scale"><span id="axisStart">00:00</span><span id="axisEnd">00:12</span></div>
+                <div id="legend"></div>
+                <div id="tagDetail"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="signals" id="signals">
+        <section class="panel signal" id="faceCard" tabindex="-1">
+          <div class="cardHead"><span class="symbol" data-icon="focus"></span><span class="cardName">表情</span><b id="faceInfo"></b><button class="cardMore" data-detail="face" title="查看数值" aria-label="查看数值" data-icon="more"></button></div>
+          <div class="cardBody">
+            <canvas id="faceMap" aria-label="实时面部轮廓，有颜色的部位是正在起作用的地方"></canvas>
+            <div id="faceScores"></div>
+          </div>
+        </section>
+        <section class="panel signal" id="bodyCard" tabindex="-1">
+          <div class="cardHead"><span class="symbol" data-icon="body"></span><span class="cardName">动作</span><b id="bodyInfo"></b><button class="cardMore" data-detail="body" title="查看数值" aria-label="查看数值" data-icon="more"></button></div>
+          <div class="cardBody">
+            <div class="bodyPlot"><canvas id="posePlot" aria-label="可见上身关节"></canvas><small id="poseEmpty">请露出双肩</small></div>
+            <canvas id="activity" aria-label="最近五秒的动作速度"></canvas>
+          </div>
+        </section>
+        <section class="panel signal" id="voiceCard" tabindex="-1">
+          <div class="cardHead"><span class="symbol" data-icon="mic"></span><span class="cardName">语气</span><b id="voiceInfo"></b><button class="cardMore" data-detail="voice" title="查看数值" aria-label="查看数值" data-icon="more"></button></div>
+          <div class="cardBody">
+            <canvas id="contour" aria-label="近期音调曲线和响度柱图"></canvas>
+            <div class="gauges"><div class="gauge unknown" id="gPitch"><span>音高</span><i><u></u></i><b>—</b></div><div class="gauge unknown" id="gLoud"><span>音量</span><i><u></u></i><b>—</b></div><div class="gauge unknown" id="gRate"><span>语速</span><i><u></u></i><b>—</b></div></div>
+          </div>
+        </section>
+        <section class="panel signal" id="languageCard" tabindex="-1">
+          <div class="cardHead"><span class="symbol" data-icon="message"></span><span class="cardName">语言</span><b id="languageTags"></b><small id="asr" hidden></small><button class="cardMore" data-detail="language" title="查看数值" aria-label="查看数值" data-icon="more"></button></div>
+          <div class="cardBody">
+            <div id="speech" role="log" aria-label="对话" aria-live="off"></div>
+            <div class="outcome" id="outcome" title="说的事情对说话人好不好"><span>坏事</span><i><u id="outcomeMark" hidden></u></i><span>好事</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="settingsPanel" aria-labelledby="settingsTitle">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <h2 id="settingsTitle">设置</h2>
+    <h3>语言模型</h3>
+    <div class="option"><span><b>厂商</b></span><select id="vendor"><option value="local">本机模型</option></select></div>
+    <form id="keyForm" hidden>
+      <div class="option"><label for="apiKey"><b>API Key</b></label><a id="keyLink" target="_blank" rel="noopener">去获取</a></div>
+      <div class="keyRow"><input id="apiKey" type="password" autocomplete="off" spellcheck="false"><button class="outline" id="saveKey">保存</button><button type="button" class="outline" id="forgetKey">移除</button></div>
+      <div class="option" id="modelRow"><span><b>模型</b></span><select id="model"></select></div>
+      <small>每句话说完后，这句和前几句的文字会发给它再判断一次。</small>
+    </form>
+    <p id="keyState" role="status" hidden></p>
+    <h3>分析</h3>
+    <div class="option stack"><span><b>情绪词和解释的语言</b></span>
+      <span class="segment" data-setting="lang"><button value="auto">跟随界面</button><button value="zh" lang="zh">中文</button><button value="en" lang="en">English</button></span></div>
+    <h3>摄像头</h3>
+    <label class="option"><span><b>同时使用麦克风</b><small>关掉后只看表情和动作</small></span><input type="checkbox" role="switch" id="withMic" checked></label>
+    <label class="option"><span><b>暂存画面供回放</b><small>只存在本页内存里，关闭页面就没有了</small></span><input type="checkbox" role="switch" id="saveTake"></label>
+    <div class="option"><span><b>校准我的自然表情</b><small>有些人天生皱眉或嘴角向下，校准后判断更准。需要先打开摄像头。</small></span><button class="outline" id="calibrate">校准</button></div>
+    <h3>画面标注</h3>
+    <label class="option"><span><b>动作标签</b></span><input type="checkbox" role="switch" id="labels" checked></label>
+    <label class="option"><span><b>手部追踪</b></span><input type="checkbox" role="switch" id="hands" checked></label>
+    <label class="option"><span><b>姿态骨架</b></span><input type="checkbox" role="switch" id="skeleton"></label>
+    <label class="option"><span><b>皮肤纹理取样区</b></span><input type="checkbox" role="switch" id="skinOverlay"></label>
+    <h3>高级</h3>
+    <label class="option"><span><b>显示帧率和延迟</b></span><input type="checkbox" role="switch" id="perf"></label>
+    <div class="option"><span><b>本机模型</b><small id="modelState"></small></span></div>
+  </dialog>
+
+  <dialog id="detailPanel" aria-label="数值">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <section id="faceDetail"><h2>表情</h2>
+      <div id="motionTags"></div>
+      <div class="textureHeading"><b>局部纹理</b><small id="textureState"></small></div>
+      <div id="regions"></div>
+      <p id="regionInfo"></p>
+      <p id="fineFace"></p>
+    </section>
+    <section id="bodyDetail"><h2>动作</h2>
+      <div class="poseData">
+        <div>肩线倾角<b id="shoulder">—</b></div><div>躯干侧倾<b id="lean">—</b></div>
+        <div>腕部可见<b id="wrists">—</b></div><div><span id="movementLabel">手臂移动速度</span><b id="armSpeed">—</b></div>
+      </div>
+      <p id="fineBody"></p>
+    </section>
+    <section id="voiceDetail"><h2>语气</h2>
+      <div class="poseData">
+        <div>音量<b id="db">—</b></div><div>基频<b id="pitch">—</b></div>
+        <div>相对音高<b id="pitchShift">—</b></div><div>相对响度<b id="gain">—</b></div>
+        <div>语速<b id="speechRate">—</b></div><div>停顿<b id="pauses">—</b></div>
+      </div>
+    </section>
+    <section id="languageDetail"><h2>语言</h2><p id="fineText"></p><small id="engine"></small></section>
+  </dialog>
+
+  <dialog id="captureDialog" aria-labelledby="captureTitle">
+    <form method="dialog"><button class="close" aria-label="取消录制">×</button></form>
+    <h2 id="captureTitle">录制分析过程</h2>
+    <label class="recChoice">
+      <input type="radio" name="captureMode" value="page" checked>
+      <span><b>整个分析页面</b><small>视频、标注和分析结果一起录，窗口外的部分也会录进去</small></span>
+    </label>
+    <label class="recChoice">
+      <input type="radio" name="captureMode" value="display" id="captureDisplay">
+      <span><b>屏幕或窗口</b><small id="displayHint">由浏览器选择范围，请留意通知和其他隐私信息</small></span>
+    </label>
+    <label class="recordAudio"><input type="checkbox" id="recordSound" checked> 包含视频原声或麦克风</label>
+    <button class="primary" id="startRecording">开始录制</button>
+  </dialog>
+
+  <dialog id="recordsPanel">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <h2>全部线索</h2>
+    <p id="noWords">还没有记录到情绪词。</p>
+    <section id="wordsBox" hidden>
+      <div id="words"></div>
+      <div id="wordInfo"></div>
+    </section>
+    <div class="sectionTitle"><h3>动作</h3><small id="count"></small></div>
+    <div class="log" id="events"></div>
+  </dialog>
+
+  <dialog id="evidencePanel">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <small id="evidenceWhen"></small>
+    <h2 id="evidenceName"></h2>
+    <p id="evidenceQuote"></p>
+    <div id="evidenceList"></div>
+    <p id="evidenceMore"></p>
+    <p id="caution"></p>
+    <button id="replayCue" class="outline">回看此刻</button>
+  </dialog>
+
+  <dialog id="testLab">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <h2>试一句话</h2>
+    <p>同一句话，前文不同，意思可能完全相反。这里只看文字，不会写进记录。</p>
+    <form id="tryForm">
+      <label>前面说了什么（可以不填，每行一句）<textarea id="before" rows="3" maxlength="600"></textarea></label>
+      <label>这句话<input id="phrase" required maxlength="150" autocomplete="off"></label>
+      <button class="primary" id="interpret">看看是什么意思</button>
+    </form>
+    <div class="examples"><button id="exampleA">例子：反话</button><button id="exampleB">例子：真心话</button></div>
+    <div id="tryResult" aria-live="polite"></div>
+  </dialog>
+
+  <dialog id="markDialog">
+    <form id="markForm">
+      <button type="button" id="closeMark" class="close" aria-label="取消">×</button>
+      <h2>记下我的感受</h2>
+      <p>写下 <b id="markAt"></b> 这一刻你自己的感受，可以和系统的判断对照。多个词用顿号分隔。</p>
+      <input id="markWord" type="text" placeholder="如 期待、忐忑、百感交集" required maxlength="120" aria-label="自己的感受" autocomplete="off">
+      <button type="submit" id="saveMark" class="primary">记录</button>
+    </form>
+  </dialog>
+
+  <dialog id="help">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <h2>怎么看</h2>
+    <h3>大字是结论，下面一句是理由</h3>
+    <p>有人说话时，结论主要来自这句话和前后对话，再看表情、语气和动作是否支持。没人说话时，表情和叹气、笑、抽泣这些声音自己也能得出结论。情绪词旁边的小标签说明用到了哪几路线索，点情绪词可以看具体依据。</p>
+    <h3>底色变浅，说明只是线索</h3>
+    <p>如果只有一路线索，而且比较弱或刚刚出现，会写成“可能”，不当作结论。</p>
+    <h3>出现提醒时，请自己判断一下</h3>
+    <p>话和表情、语气对不上时会提醒你，比如嘴上在夸但语气偏愤怒，可能是反话，也可能只是激动。</p>
+    <h3>颜色代表情绪</h3>
+    <ul class="colorKey"><li data-family="anger">怒</li><li data-family="sad">悲</li><li data-family="joy">喜</li><li data-family="tense">紧张</li><li data-family="shame">羞愧</li><li data-family="surprise">惊讶</li><li data-family="disgust">厌恶</li></ul>
+    <h3>会错在哪里</h3>
+    <p>听错字、多人抢话、背景音乐、光线不好和侧脸都会影响结果。系统只描述可以观察到的表达，不能确定一个人心里真正的想法。</p>
+    <h3>快捷操作</h3>
+    <p>空格暂停或继续。画面里有多个人时，点一张脸切换观察对象。</p>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

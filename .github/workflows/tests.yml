@@ -1,0 +1,24 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.13', cache: pip}
+      - uses: actions/setup-node@v7
+        with: {node-version: 22, cache: npm}
+      - run: pip install -r requirements.txt
+      - run: npm ci
+      - run: npm test
+      # Tests that need the model files are skipped when the files are absent.
+      - run: python -m pytest -q

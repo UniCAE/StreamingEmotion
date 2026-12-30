@@ -1,0 +1,886 @@
+[
+ {
+  "id": "dev-0",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "上周就说在处理了。"
+   }
+  ],
+  "who": "B",
+  "text": "您这效率，我奶奶都比您快。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-1",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "昨天给你打了六个电话你一个没接。"
+   },
+   {
+    "who": "B",
+    "text": "啊我在忙。"
+   }
+  ],
+  "who": "A",
+  "text": "行，你是大忙人，我理解。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-2",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "哇，这汤咸得很有创意。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "disgust"
+  ]
+ },
+ {
+  "id": "dev-3",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "你可太会安排了，三个会撞一块儿。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-4",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "大家都说周末加不了班。"
+   }
+  ],
+  "who": "B",
+  "text": "合着就我一个人有空是吧。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-5",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "他临时说晚饭不来了。"
+   }
+  ],
+  "who": "B",
+  "text": "挺好，又省了一顿饭钱。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-6",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "早上报修，中午就修好了。"
+   }
+  ],
+  "who": "B",
+  "text": "您这效率，真没得说。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-7",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "你可太会安排了，一天逛完三个景点还不累。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-8",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "这汤味道很有创意，我再来一碗。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-9",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "我们订了三个人的票，没算你。"
+   }
+  ],
+  "who": "B",
+  "text": "没事，你们去吧，我在家也挺好的。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-10",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "名额已经给别人了。"
+   }
+  ],
+  "who": "B",
+  "text": "哦，那就这样吧。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-11",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "她说今天不来了。"
+   }
+  ],
+  "who": "B",
+  "text": "我还特意换了身衣服。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-12",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "周六一起吃个饭？"
+   }
+  ],
+  "who": "B",
+  "text": "改天吧，最近事儿有点多。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ]
+ },
+ {
+  "id": "dev-13",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "这个价格您看行吗？"
+   }
+  ],
+  "who": "B",
+  "text": "我再考虑考虑，回头联系你。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ]
+ },
+ {
+  "id": "dev-14",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "总算毕业了，就是以后见不着你们了。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-15",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "升职是升了，可我一点都高兴不起来。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-16",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "你再说一遍试试。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-17",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "我忍你很久了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-18",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "这点小事都要我擦屁股。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-19",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "呃，我刚才那句话你们都听见了？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "fear"
+  ]
+ },
+ {
+  "id": "dev-20",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "把门带上，谢谢。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-21",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "会议改到三点了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-22",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "我们搞了很久，中间换过两版方案，现在是第三版。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-23",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "他昨天没来，是因为发烧了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-24",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "老板当时特别生气，把杯子都摔了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-25",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "快递丢了，客服说让我自己找。"
+   }
+  ],
+  "who": "B",
+  "text": "这服务真周到。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-26",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "快递送到五楼，还帮我把旧箱子带走了。"
+   }
+  ],
+  "who": "B",
+  "text": "这服务真周到。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-27",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "你答应陪我过生日的。"
+   },
+   {
+    "who": "B",
+    "text": "公司临时有事。"
+   },
+   {
+    "who": "A",
+    "text": "嗯。"
+   },
+   {
+    "who": "B",
+    "text": "下次一定补上。"
+   }
+  ],
+  "who": "A",
+  "text": "好，下次。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-28",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "报告我发你邮箱了。"
+   },
+   {
+    "who": "B",
+    "text": "收到。"
+   }
+  ],
+  "who": "B",
+  "text": "第三页的数字能再核对一下吗？",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-29",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "这个需求我提了三遍了。"
+   },
+   {
+    "who": "B",
+    "text": "在排期。"
+   }
+  ],
+  "who": "A",
+  "text": "那我就等着呗，反正等习惯了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-30",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "手术很顺利。"
+   }
+  ],
+  "who": "B",
+  "text": "谢天谢地，我腿都软了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-31",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "妈，我考上了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-32",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "你是不是还在生我气？"
+   }
+  ],
+  "who": "B",
+  "text": "没有，早就过去了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-33",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "服务器昨晚崩了两次，日志里是内存不足。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-34",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "A",
+    "text": "他又请假了。"
+   },
+   {
+    "who": "B",
+    "text": "那活儿谁干？"
+   }
+  ],
+  "who": "A",
+  "text": "还能有谁，我呗。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-35",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "都怪我，要是早点送她去医院就好了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-36",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "Your refund will take another six weeks."
+   }
+  ],
+  "who": "B",
+  "text": "Fantastic, take your time.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-37",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "We finished two days early."
+   }
+  ],
+  "who": "B",
+  "text": "Fantastic, you guys are amazing.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-38",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "We went ahead and ordered without you."
+   }
+  ],
+  "who": "B",
+  "text": "Oh. No, that's fine, I wasn't that hungry.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-39",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "Want to join the hiking trip?"
+   }
+  ],
+  "who": "B",
+  "text": "Let me check and get back to you.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ]
+ },
+ {
+  "id": "dev-40",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "I've told you four times already.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-41",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "The build failed because a dependency was missing.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-42",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "My manager was furious about the numbers.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-43",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "I got the job, but it means leaving my friends.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "dev-44",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "What time does the pharmacy close?",
+  "polarity": "neutral",
+  "irony": false,
+  "families": []
+ },
+ {
+  "id": "dev-45",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "He forgot our anniversary again."
+   }
+  ],
+  "who": "B",
+  "text": "What a romantic.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ]
+ },
+ {
+  "id": "dev-46",
+  "lang": "en",
+  "context": [
+   {
+    "who": "A",
+    "text": "He flew back overnight just to be there for my birthday."
+   }
+  ],
+  "who": "B",
+  "text": "What a romantic.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "dev-47",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "I keep checking my phone, they said they'd call by noon.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ]
+ },
+ {
+  "id": "mix-01",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "考上了是考上了，可一想到学费我就睡不着。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ]
+ },
+ {
+  "id": "mix-02",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "他总算肯道歉了，可惜晚了三年。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "mix-03",
+  "lang": "zh",
+  "context": [
+   {
+    "who": "B",
+    "text": "你升职了，恭喜啊！"
+   }
+  ],
+  "who": "A",
+  "text": "谢谢，就是以后得天天加班，头都大了。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "anger"
+  ]
+ },
+ {
+  "id": "mix-04",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "女儿今天自己去上学了，我又骄傲又有点空落落的。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "mix-05",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "第一次上台，又紧张又过瘾。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ]
+ },
+ {
+  "id": "mix-06",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "手术很顺利，可后面还要化疗，我心里还是悬着。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ]
+ },
+ {
+  "id": "mix-07",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "虽然下了一天雨，但是玩得特别痛快。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "mix-08",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "房子卖了个好价钱，可签字那一刻我眼泪都快下来了。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "mix-09",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "We finally sold the house, but I cried handing over the keys.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "mix-10",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "I am thrilled about the baby and absolutely terrified.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ]
+ },
+ {
+  "id": "mix-11",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "It rained all day but honestly we had a blast.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ]
+ },
+ {
+  "id": "mix-12",
+  "lang": "en",
+  "context": [],
+  "who": "A",
+  "text": "She said yes, though her dad still will not speak to me.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ]
+ },
+ {
+  "id": "mix-13",
+  "lang": "zh",
+  "context": [],
+  "who": "A",
+  "text": "菜是好吃，可惜服务员爱答不理的。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "anger"
+  ]
+ }
+]

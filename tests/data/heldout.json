@@ -1,0 +1,2322 @@
+[
+ {
+  "id": "zh-001",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "你那件羊毛衫我顺手扔洗衣机里了，开的高温，现在好像只有孩子能穿了。"
+   }
+  ],
+  "who": "B",
+  "text": "你可帮了我大忙了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ],
+  "note": "sweater ruined by the 'help'"
+ },
+ {
+  "id": "zh-002",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "你那报销单我顺路给你贴好交上去了，今天可是最后一天。"
+   }
+  ],
+  "who": "B",
+  "text": "你可帮了我大忙了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "real favour done before a deadline"
+ },
+ {
+  "id": "zh-003",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "帐篷带了，睡袋带了，连咖啡机我都背上来了。"
+   },
+   {
+    "who": "B",
+    "text": "那喝的水呢？"
+   },
+   {
+    "who": "A",
+    "text": "水啊……我以为山上有卖的。"
+   }
+  ],
+  "who": "B",
+  "text": "你考虑得真周到。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "forgot the one essential thing"
+ },
+ {
+  "id": "zh-004",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "我想着你妈腿脚不方便，就订了一楼的房间，轮椅也跟酒店借好了。"
+   }
+  ],
+  "who": "B",
+  "text": "你考虑得真周到。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "thoughtful arrangement for her mother"
+ },
+ {
+  "id": "zh-005",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "我都转了四个人了，每个人都让我从头再说一遍。"
+   },
+   {
+    "who": "A",
+    "text": "非常抱歉给您带来不便。"
+   },
+   {
+    "who": "A",
+    "text": "您这个情况呢，我还得帮您转回最开始那个部门。"
+   }
+  ],
+  "who": "B",
+  "text": "你们这服务，真是没得说。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "sent round in circles by customer service"
+ },
+ {
+  "id": "zh-006",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "您落在车上的箱子，我给您送到酒店前台了。"
+   },
+   {
+    "who": "B",
+    "text": "哎呀，那得给您加点钱吧？"
+   },
+   {
+    "who": "A",
+    "text": "不用不用，顺路的事儿。"
+   }
+  ],
+  "who": "B",
+  "text": "你们这服务，真是没得说。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "driver returned a suitcase for free"
+ },
+ {
+  "id": "zh-007",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "你去吧，孩子我看着呢。"
+   },
+   {
+    "who": "B",
+    "text": "我回来了，孩子人呢？"
+   },
+   {
+    "who": "A",
+    "text": "咦，刚还在这儿玩滑梯呢……"
+   }
+  ],
+  "who": "B",
+  "text": "有你在，我可太放心了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "fear"
+  ],
+  "note": "he lost sight of the child"
+ },
+ {
+  "id": "zh-008",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "妈的药我看着她吃的，血压也量了，正常，你就踏踏实实出差。"
+   }
+  ],
+  "who": "B",
+  "text": "有你在，我可太放心了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "mother well looked after"
+ },
+ {
+  "id": "zh-009",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "停好了啊，就是蹭了一下墙。"
+   },
+   {
+    "who": "B",
+    "text": "蹭了一下？后视镜都掉地上了。"
+   }
+  ],
+  "who": "B",
+  "text": "你这技术，真绝了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "bad parking damaged the car"
+ },
+ {
+  "id": "zh-010",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "你看，前后就差一拳头，我一把就倒进去了。"
+   }
+  ],
+  "who": "B",
+  "text": "你这技术，真绝了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy",
+   "surprise"
+  ],
+  "note": "admires a perfect parking job"
+ },
+ {
+  "id": "zh-011",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "我正跟客户视频汇报呢，怎么突然断网了？"
+   },
+   {
+    "who": "A",
+    "text": "哦，我看网有点慢，就把路由器重启了一下。"
+   }
+  ],
+  "who": "B",
+  "text": "你这时间挑得，真好。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "router restarted mid client call"
+ },
+ {
+  "id": "zh-012",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "我特意请的周三的假，你看，花全开了，还没什么人。"
+   }
+  ],
+  "who": "B",
+  "text": "你这时间挑得，真好。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "full bloom and no crowds"
+ },
+ {
+  "id": "zh-013",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "我那个退款到底什么时候能到？"
+   },
+   {
+    "who": "A",
+    "text": "您好，已经在处理了呢。"
+   },
+   {
+    "who": "B",
+    "text": "上个月你们就是这么跟我说的。"
+   },
+   {
+    "who": "A",
+    "text": "是的呢，目前还是处理中。"
+   }
+  ],
+  "who": "B",
+  "text": "这效率，我服了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "refund stuck for over a month"
+ },
+ {
+  "id": "zh-014",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "你上午说的那三张图我都改完了，附录也顺手补上了。"
+   }
+  ],
+  "who": "B",
+  "text": "这效率，我服了。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy",
+   "surprise"
+  ],
+  "note": "three figures done within hours"
+ },
+ {
+  "id": "zh-015",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "我离婚这事儿，你先别跟别人说啊。"
+   },
+   {
+    "who": "A",
+    "text": "放心，我嘴严着呢。"
+   },
+   {
+    "who": "A",
+    "text": "对了，我跟咱组里人都打了招呼，让大家这段时间多照顾照顾你。"
+   }
+  ],
+  "who": "B",
+  "text": "太谢谢你了，真的。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad",
+   "shame"
+  ],
+  "note": "secret was spread to the whole team"
+ },
+ {
+  "id": "zh-016",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "我那套笔记给你复印了一份，老师划的重点我都标红了。"
+   }
+  ],
+  "who": "B",
+  "text": "太谢谢你了，真的。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "grateful for shared notes"
+ },
+ {
+  "id": "zh-017",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "最后那块蛋糕我吃了啊，盘子给你留水池里了。"
+   }
+  ],
+  "who": "B",
+  "text": "你对我可真好。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "left only the dirty plate"
+ },
+ {
+  "id": "zh-018",
+  "lang": "zh",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "我看你又加班，就没先吃，菜一直给你温着呢。"
+   }
+  ],
+  "who": "B",
+  "text": "你对我可真好。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "partner waited with warm dinner"
+ },
+ {
+  "id": "zh-019",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [],
+  "who": "B",
+  "text": "借，又是借。上个月借我的油，上礼拜借我的米，下回您干脆把冰箱也一块儿借走得了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "mock invitation to a freeloading flatmate"
+ },
+ {
+  "id": "zh-020",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [],
+  "who": "A",
+  "text": "好家伙，就开了一个窗口，队都排到大马路上了，我今天这运气可真是太好了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "'great luck' said about a terrible queue"
+ },
+ {
+  "id": "zh-021",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [],
+  "who": "B",
+  "text": "对对对，特别简单，一句话的事儿，反正熬夜改的又不是你。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "mocks someone who calls the work easy"
+ },
+ {
+  "id": "zh-022",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "今天晚上我保证不看手机，好好陪你说说话。"
+   },
+   {
+    "who": "B",
+    "text": "行啊。"
+   },
+   {
+    "who": "A",
+    "text": "等会儿啊，我回个消息……你刚才说到哪儿了？"
+   }
+  ],
+  "who": "B",
+  "text": "嗯，陪得可真认真。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ],
+  "note": "he broke the no-phone promise"
+ },
+ {
+  "id": "zh-023",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "把他换上去，他射门准。"
+   },
+   {
+    "who": "C",
+    "text": "哎呀，又踢飞了！这都第三个空门了。"
+   }
+  ],
+  "who": "B",
+  "text": "准，太准了，再高点儿飞机都让他给打下来了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "joy"
+  ],
+  "note": "striker keeps missing open goals"
+ },
+ {
+  "id": "zh-024",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "我约的是九点的号，前面还有几个啊？"
+   },
+   {
+    "who": "C",
+    "text": "还有三十多个，您先坐会儿。"
+   },
+   {
+    "who": "A",
+    "text": "这都十一点半了。"
+   }
+  ],
+  "who": "A",
+  "text": "那这预约可真是太有用了。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "appointment made no difference to the wait"
+ },
+ {
+  "id": "zh-025",
+  "lang": "zh",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "这基金你赶紧买，我们同事都赚了。"
+   },
+   {
+    "who": "B",
+    "text": "行，那我也买点儿。"
+   },
+   {
+    "who": "A",
+    "text": "哟，跌成这样了？我当初就觉得它不靠谱。"
+   }
+  ],
+  "who": "B",
+  "text": "嗯，还是您有先见之明。",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "he was the one who recommended it"
+ },
+ {
+  "id": "zh-026",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "妈，这周末又得加班，我就不回去了啊。"
+   }
+  ],
+  "who": "B",
+  "text": "没事没事，你忙你的，排骨我先冻上，等你下回来再做。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "mother hides letdown over cancelled visit"
+ },
+ {
+  "id": "zh-027",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "B",
+    "text": "十八号是咱俩纪念日，我想在家做几个菜。"
+   },
+   {
+    "who": "A",
+    "text": "行啊，到时候再说。"
+   },
+   {
+    "who": "B",
+    "text": "今天就十八号了。"
+   },
+   {
+    "who": "A",
+    "text": "哦对，我约了人打球，晚上不回来吃了啊。"
+   }
+  ],
+  "who": "B",
+  "text": "嗯，你去吧，反正我也没买什么菜。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad",
+   "anger"
+  ],
+  "note": "anniversary forgotten"
+ },
+ {
+  "id": "zh-028",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "不好意思啊，我们综合考虑，最后定的是另一位候选人。"
+   }
+  ],
+  "who": "B",
+  "text": "啊……好的，没关系，那我再看看别的机会吧。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "rejected applicant stays polite"
+ },
+ {
+  "id": "zh-029",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "上礼拜我们几个去爬山了，给你看看照片，可好玩了。"
+   }
+  ],
+  "who": "B",
+  "text": "哦，原来你们都去了啊，我还以为没定下来呢。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad",
+   "surprise"
+  ],
+  "note": "realises she was left out"
+ },
+ {
+  "id": "zh-030",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "爸，我俩商量了一下，今年过年去她家过。"
+   }
+  ],
+  "who": "B",
+  "text": "行，在哪儿过都一样，我跟你妈俩人，还清静点儿。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "father covers loneliness at new year"
+ },
+ {
+  "id": "zh-031",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "B",
+    "text": "今年生日你给我准备什么啦？"
+   },
+   {
+    "who": "A",
+    "text": "你猜。"
+   },
+   {
+    "who": "A",
+    "text": "当当当当，榨汁机！厨房正好缺一个。"
+   }
+  ],
+  "who": "B",
+  "text": "哦……挺好的，挺实用的，家里能用上。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "underwhelming birthday gift"
+ },
+ {
+  "id": "zh-032",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "老师，参加比赛的名单里有我吗？"
+   },
+   {
+    "who": "C",
+    "text": "这回名额满了，下次吧。"
+   }
+  ],
+  "who": "A",
+  "text": "没事儿，那我给他们搬搬东西也行。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "child not picked for the team"
+ },
+ {
+  "id": "zh-033",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [],
+  "who": "A",
+  "text": "不用等我了，我自己吃也挺好的，都习惯了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "lonely resignation"
+ },
+ {
+  "id": "zh-034",
+  "lang": "zh",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "这个方案你做得最熟，下周你去给客户讲。"
+   },
+   {
+    "who": "B",
+    "text": "好，那我这两天好好准备准备。"
+   },
+   {
+    "who": "A",
+    "text": "对了，客户那个会，主管说他亲自去讲。"
+   }
+  ],
+  "who": "B",
+  "text": "哦……行，那我把讲稿也发给他吧。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "loses the chance he prepared for"
+ },
+ {
+  "id": "zh-035",
+  "lang": "zh",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "我周六搬家，你过来给我搭把手呗？"
+   }
+  ],
+  "who": "B",
+  "text": "哎呀，周六啊……我看看吧，我这腰最近也不太行。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "fear"
+  ],
+  "note": "excuse to get out of helping"
+ },
+ {
+  "id": "zh-036",
+  "lang": "zh",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "小伙子，还单着呢吧？我有个侄女，人特别好，明天见见？"
+   }
+  ],
+  "who": "B",
+  "text": "阿姨，那个……谢谢您啊，我现在真没这个想法，以后再说吧。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "fear"
+  ],
+  "note": "awkwardly dodges matchmaking"
+ },
+ {
+  "id": "zh-037",
+  "lang": "zh",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "新来的那个项目你也一块儿带了吧，能者多劳嘛。"
+   }
+  ],
+  "who": "B",
+  "text": "领导，我手上这三个都已经……要不您看看，有没有别的同事能分担一点儿？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear",
+   "anger",
+   "shame"
+  ],
+  "note": "reluctant to take more work"
+ },
+ {
+  "id": "zh-038",
+  "lang": "zh",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "上回那五千，我发了奖金就还你啊。"
+   },
+   {
+    "who": "B",
+    "text": "没事儿，不着急。"
+   },
+   {
+    "who": "A",
+    "text": "那什么，你能不能再借我三千，应个急？"
+   }
+  ],
+  "who": "B",
+  "text": "呃……我这刚交完房租，可能真拿不出来了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "fear",
+   "anger"
+  ],
+  "note": "unwilling to lend again, earlier loan unpaid"
+ },
+ {
+  "id": "zh-039",
+  "lang": "zh",
+  "category": "polite_refusal",
+  "context": [],
+  "who": "A",
+  "text": "老师，上台发言这个……要不还是让别的同学去吧，我就算了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear",
+   "shame"
+  ],
+  "note": "shy about speaking on stage"
+ },
+ {
+  "id": "zh-040",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [],
+  "who": "A",
+  "text": "闺女通知书到了，我是真高兴，可一想到她要去那么远，心里又空落落的。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ],
+  "note": "proud but already missing her"
+ },
+ {
+  "id": "zh-041",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [],
+  "who": "A",
+  "text": "总算辞了，爽是真爽，就是下个月房租还不知道在哪儿呢。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ],
+  "note": "relief at quitting plus money worry"
+ },
+ {
+  "id": "zh-042",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "A",
+    "text": "你们队昨天赢了吧？冠军啊！"
+   }
+  ],
+  "who": "B",
+  "text": "赢是赢了，也挺激动的，就是老队长最后一场伤着下去的，看着心里真不是滋味。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ],
+  "note": "win spoiled by captain's injury"
+ },
+ {
+  "id": "zh-043",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "B",
+    "text": "我在商场门口等了你一个多钟头。"
+   },
+   {
+    "who": "A",
+    "text": "我错了我错了，你看，我绕了半个城给你买的栗子。"
+   }
+  ],
+  "who": "B",
+  "text": "气死我了你……下回再这样我真不理你了啊。栗子呢，拿来，还热乎吗？",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "anger",
+   "joy"
+  ],
+  "note": "still cross but softening"
+ },
+ {
+  "id": "zh-044",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [],
+  "who": "A",
+  "text": "升上去了，是好事儿，可那位置本来该是我师傅的，我都不知道明天怎么见他。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "shame",
+   "sad"
+  ],
+  "note": "promotion with guilt toward mentor"
+ },
+ {
+  "id": "zh-045",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "A",
+    "text": "手术做完了，挺顺利的，人也醒了。"
+   }
+  ],
+  "who": "B",
+  "text": "哎哟，可算出来了……不过大夫说还得等化验结果，我这心还是有一半悬着。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ],
+  "note": "relieved but still worried"
+ },
+ {
+  "id": "zh-046",
+  "lang": "zh",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "A",
+    "text": "老房子卖出去了？听说价钱还挺高。"
+   }
+  ],
+  "who": "B",
+  "text": "嗯，比想的高不少，挺满意的。就是临走关门的时候，看见墙上给孩子量身高划的那些道儿，差点儿没绷住。",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ],
+  "note": "good sale, sad goodbye to the house"
+ },
+ {
+  "id": "zh-047",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [],
+  "who": "A",
+  "text": "我这都打第三回电话了，你们到底谁能给我个准话？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "fed up with no clear answer"
+ },
+ {
+  "id": "zh-048",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "A",
+    "text": "妈，再玩五分钟，就五分钟。"
+   },
+   {
+    "who": "B",
+    "text": "半个小时以前你就是这么说的。"
+   }
+  ],
+  "who": "B",
+  "text": "你自己抬头看看现在几点了。我数三下啊。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "parent out of patience"
+ },
+ {
+  "id": "zh-049",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "A",
+    "text": "你那段代码我看着不顺眼，直接给你重写了，已经合进去了。"
+   }
+  ],
+  "who": "B",
+  "text": "你动之前就不能先问我一声吗？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "resents the unasked rewrite"
+ },
+ {
+  "id": "zh-050",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [],
+  "who": "A",
+  "text": "哎，你倒是走啊，绿灯都快没了！",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "impatient driver"
+ },
+ {
+  "id": "zh-051",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "A",
+    "text": "你先听我解释，真不是你想的那样。"
+   }
+  ],
+  "who": "B",
+  "text": "不用解释了，我现在不想听，你出去。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger",
+   "sad"
+  ],
+  "note": "shuts partner out"
+ },
+ {
+  "id": "zh-052",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "B",
+    "text": "我花生过敏，麻烦千万别放花生啊。"
+   },
+   {
+    "who": "A",
+    "text": "好嘞，记下了。"
+   },
+   {
+    "who": "B",
+    "text": "谢谢啊。"
+   },
+   {
+    "who": "A",
+    "text": "您的凉面来了，您慢用。"
+   }
+  ],
+  "who": "B",
+  "text": "你过来看看，这上面撒的是什么。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "allergy request was ignored"
+ },
+ {
+  "id": "zh-053",
+  "lang": "zh",
+  "category": "implicit_anger",
+  "context": [],
+  "who": "A",
+  "text": "楼上的，现在夜里一点了，你们家怎么还在拍球啊？能不能消停会儿，别人明天还得上班呢！",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "neighbour confronts late-night noise"
+ },
+ {
+  "id": "zh-054",
+  "lang": "zh",
+  "category": "anxiety",
+  "context": [],
+  "who": "A",
+  "text": "都十一点多了，她手机还是关机，她平时不这样的啊。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ],
+  "note": "someone has not come home"
+ },
+ {
+  "id": "zh-055",
+  "lang": "zh",
+  "category": "anxiety",
+  "context": [
+   {
+    "who": "A",
+    "text": "下一个就到你上场了啊。"
+   }
+  ],
+  "who": "B",
+  "text": "你摸摸我这手，全是汗，词儿我现在一个字都想不起来了。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ],
+  "note": "stage fright"
+ },
+ {
+  "id": "zh-056",
+  "lang": "zh",
+  "category": "anxiety",
+  "context": [
+   {
+    "who": "A",
+    "text": "体检中心来电话了，说让你本人过去一趟。"
+   }
+  ],
+  "who": "B",
+  "text": "本人去？电话里不能说吗？他们有没有说是哪一项有问题啊？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ],
+  "note": "dreads the medical result"
+ },
+ {
+  "id": "zh-057",
+  "lang": "zh",
+  "category": "anxiety",
+  "context": [],
+  "who": "A",
+  "text": "我刚把消息发出去了，可我又看了一遍，那句话是不是说重了啊，他会不会多想？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear",
+   "shame"
+  ],
+  "note": "worries about how a message lands"
+ },
+ {
+  "id": "zh-058",
+  "lang": "zh",
+  "category": "embarrassment",
+  "context": [],
+  "who": "A",
+  "text": "啊？我刚才一直没关麦啊？那我跟我妈说的那些……你们都听见了？",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "surprise"
+  ],
+  "note": "hot mic in an online meeting"
+ },
+ {
+  "id": "zh-059",
+  "lang": "zh",
+  "category": "embarrassment",
+  "context": [
+   {
+    "who": "A",
+    "text": "你是不是忘了今天要来车站接我？"
+   }
+  ],
+  "who": "B",
+  "text": "哎哟，我这脑子……你还在那儿站着呢？我现在就出门，晚上我请你吃饭。",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame"
+  ],
+  "note": "forgot to pick up a friend"
+ },
+ {
+  "id": "zh-060",
+  "lang": "zh",
+  "category": "embarrassment",
+  "context": [],
+  "who": "A",
+  "text": "不好意思不好意思，我把您认成我同学了，还上来就拍您一下……",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame"
+  ],
+  "note": "slapped a stranger's shoulder by mistake"
+ },
+ {
+  "id": "zh-061",
+  "lang": "zh",
+  "category": "warmth",
+  "context": [],
+  "who": "A",
+  "text": "我一推门，灯还给我留着呢，锅里的汤还是热的。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "touched by being waited for"
+ },
+ {
+  "id": "zh-062",
+  "lang": "zh",
+  "category": "warmth",
+  "context": [
+   {
+    "who": "A",
+    "text": "妈，我到楼下了，车没晚点。"
+   }
+  ],
+  "who": "B",
+  "text": "哎，到了就好，到了就好，快上来，饺子这就下锅。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "mother glad child is home"
+ },
+ {
+  "id": "zh-063",
+  "lang": "zh",
+  "category": "warmth",
+  "context": [
+   {
+    "who": "A",
+    "text": "大夫刚说了，是良性的，不用做手术。"
+   }
+  ],
+  "who": "B",
+  "text": "……行，行，那咱回家，路上买点儿你爱吃的。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "quiet relief at a good diagnosis"
+ },
+ {
+  "id": "zh-064",
+  "lang": "zh",
+  "category": "warmth",
+  "context": [
+   {
+    "who": "A",
+    "text": "你家孩子上学期数学不是没及格吗？"
+   },
+   {
+    "who": "B",
+    "text": "可不是嘛，那会儿天天给他补。"
+   },
+   {
+    "who": "A",
+    "text": "那这回考了多少啊？"
+   }
+  ],
+  "who": "B",
+  "text": "九十二，都是他自己学的，我一次都没催。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "understated parental pride"
+ },
+ {
+  "id": "zh-065",
+  "lang": "zh",
+  "category": "warmth",
+  "context": [],
+  "who": "A",
+  "text": "你快看，他自己把鞋带系上了，还非得给他妹妹也系一个。",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "delighted by the child"
+ },
+ {
+  "id": "zh-066",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "我们老板今天发火了，把整个组都叫过去训了一顿，我那会儿在外面见客户。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: reports boss's anger"
+ },
+ {
+  "id": "zh-067",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "你怎么没回我呀，是不是生我气了？"
+   }
+  ],
+  "who": "B",
+  "text": "没有没有，没生气，我刚才在开车，没看见消息。你说吧，什么事儿？",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: plain denial of anger"
+ },
+ {
+  "id": "zh-068",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "训练任务跑到一半被系统 killed 了，应该是内存超了，我把 batch size 调小一点再跑一遍。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: technical 'killed'"
+ },
+ {
+  "id": "zh-069",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "各位旅客，受流量控制影响，本次航班预计晚四十分钟起飞，登机口不变。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: factual delay notice"
+ },
+ {
+  "id": "zh-070",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "测试环境现在什么情况？"
+   }
+  ],
+  "who": "B",
+  "text": "登录接口返回失败，错误码是五零二，日志我贴群里了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: technical failure report"
+ },
+ {
+  "id": "zh-071",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "客户那边怎么说的？"
+   }
+  ],
+  "who": "B",
+  "text": "他原话是，你们这做的什么东西，然后让咱们周四之前给一版新的。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: quotes the client's complaint"
+ },
+ {
+  "id": "zh-072",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "请问一下，这个比网上贵二十块钱，是型号不一样吗？",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: plain price question"
+ },
+ {
+  "id": "zh-073",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "我刚从公司出来。"
+   }
+  ],
+  "who": "B",
+  "text": "你们现在一般几点下班？我看看位子订几点的合适。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: question that could sound like a complaint"
+ },
+ {
+  "id": "zh-074",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "他俩昨天吵架了，她说她气得一宿没睡，后来是她妹妹过去陪的她。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: reports a third party's fight"
+ },
+ {
+  "id": "zh-075",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "这个演员在里头演谁啊？"
+   }
+  ],
+  "who": "B",
+  "text": "演那个老爱哭的二儿子，第三集就死了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: plot facts with crying and death"
+ },
+ {
+  "id": "zh-076",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "你昨天在群里跟他吵得挺凶啊。"
+   },
+   {
+    "who": "B",
+    "text": "昨天是有点儿。"
+   },
+   {
+    "who": "A",
+    "text": "那今天那会还开吗？"
+   }
+  ],
+  "who": "B",
+  "text": "开，十点，议程我已经跟他对过了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: earlier quarrel, current turn is logistics"
+ },
+ {
+  "id": "zh-077",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "麻烦您在这儿签个字，身份证复印件留一份就可以了。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "polite counter instruction"
+ },
+ {
+  "id": "zh-078",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "下午那个会改到几点了？"
+   }
+  ],
+  "who": "B",
+  "text": "改到三点了，还是原来那个链接。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "schedule fact"
+ },
+ {
+  "id": "zh-079",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "师傅，前面路口右转，到小区北门停就行。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "taxi direction"
+ },
+ {
+  "id": "zh-080",
+  "lang": "zh",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "您好，这个药怎么吃？"
+   }
+  ],
+  "who": "B",
+  "text": "一天三次，一次两片，饭后吃。",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "dosage instruction"
+ },
+ {
+  "id": "en-001",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "Hey, so the boiler's out again, and the guy can't come till Thursday."
+   }
+  ],
+  "who": "B",
+  "text": "Well, that's exactly what I needed today.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger",
+   "sad"
+  ],
+  "note": "bad news on a bad day"
+ },
+ {
+  "id": "en-002",
+  "lang": "en",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "Kids are asleep, the bath's running, and I ordered from that noodle place. Go sit down."
+   }
+  ],
+  "who": "B",
+  "text": "Well, that's exactly what I needed today.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "relief at being looked after"
+ },
+ {
+  "id": "en-003",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "I've got the chargers, the adapters, the neck pillows, all of it."
+   },
+   {
+    "who": "B",
+    "text": "And the passports?"
+   },
+   {
+    "who": "A",
+    "text": "Oh. They're, um... they're on the kitchen table."
+   }
+  ],
+  "who": "B",
+  "text": "Wow, you really thought of everything.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "passports left at home"
+ },
+ {
+  "id": "en-004",
+  "lang": "en",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "There's snacks for the kids, spare batteries, and I printed the tickets in case your phone dies."
+   }
+  ],
+  "who": "B",
+  "text": "Wow, you really thought of everything.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy",
+   "surprise"
+  ],
+  "note": "impressed by the preparation"
+ },
+ {
+  "id": "en-005",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "I'm calling in sick tomorrow, okay? I just need one day off."
+   },
+   {
+    "who": "A",
+    "text": "Yeah, you deserve it."
+   },
+   {
+    "who": "A",
+    "text": "So your boss rang the house, and I told her you'd gone to the beach."
+   }
+  ],
+  "who": "B",
+  "text": "You're a real lifesaver, you know that?",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "blew the cover story"
+ },
+ {
+  "id": "en-006",
+  "lang": "en",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "You left your inhaler at the gym, so I ran it over before your match."
+   }
+  ],
+  "who": "B",
+  "text": "You're a real lifesaver, you know that?",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "grateful for the inhaler"
+ },
+ {
+  "id": "en-007",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "I've been on hold for an hour and a half."
+   },
+   {
+    "who": "A",
+    "text": "I do apologize for that. So for this one, you'll actually need to hang up and call a different number."
+   }
+  ],
+  "who": "B",
+  "text": "Fantastic. Best customer service I've ever had.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "long hold ends in a dead end"
+ },
+ {
+  "id": "en-008",
+  "lang": "en",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "We kept the shop open so you could make it, and I fixed the strap while I was at it. No charge."
+   }
+  ],
+  "who": "B",
+  "text": "Fantastic. Best customer service I've ever had.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "shop went out of its way"
+ },
+ {
+  "id": "en-009",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "I can't find the house keys."
+   },
+   {
+    "who": "B",
+    "text": "The ones we just had cut on Monday?"
+   },
+   {
+    "who": "A",
+    "text": "Yeah. Both sets."
+   }
+  ],
+  "who": "B",
+  "text": "I honestly don't know how you do it.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "lost keys yet again"
+ },
+ {
+  "id": "en-010",
+  "lang": "en",
+  "category": "sincere_praise",
+  "context": [
+   {
+    "who": "A",
+    "text": "So I did the night shift, got the kids to school, and then went and passed my nursing exam."
+   }
+  ],
+  "who": "B",
+  "text": "I honestly don't know how you do it.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy",
+   "surprise"
+  ],
+  "note": "admires her stamina"
+ },
+ {
+  "id": "en-011",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [],
+  "who": "A",
+  "text": "Oh, lovely, a forced update, right in the middle of my presentation. Couldn't have picked a better moment.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "update interrupts a talk"
+ },
+ {
+  "id": "en-012",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "A",
+    "text": "I'll do the dishes tonight, I swear, you won't even have to ask."
+   },
+   {
+    "who": "B",
+    "text": "Okay, great."
+   },
+   {
+    "who": "A",
+    "text": "Hey, how come there's no clean forks?"
+   }
+  ],
+  "who": "B",
+  "text": "No idea. I heard somebody had the dishes totally under control.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "he never did the dishes"
+ },
+ {
+  "id": "en-013",
+  "lang": "en",
+  "category": "sarcasm",
+  "context": [
+   {
+    "who": "B",
+    "text": "Wait, those were my slides you showed them."
+   },
+   {
+    "who": "A",
+    "text": "Yeah, and they went crazy for it. They said it was the best idea I've had all year."
+   }
+  ],
+  "who": "B",
+  "text": "Your idea, right. Must've taken you ages.",
+  "polarity": "negative",
+  "irony": true,
+  "families": [
+   "anger"
+  ],
+  "note": "colleague took the credit"
+ },
+ {
+  "id": "en-014",
+  "lang": "en",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "So, um, in the end we went with the other design."
+   }
+  ],
+  "who": "B",
+  "text": "Oh. No, that's fine. I'm sure theirs was stronger.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "designer swallows the rejection"
+ },
+ {
+  "id": "en-015",
+  "lang": "en",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "Dad, I don't think we can make it out for the holidays this year. Flights are crazy."
+   }
+  ],
+  "who": "B",
+  "text": "Oh, don't you worry about it. We'll just get a smaller turkey.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "father plays down his letdown"
+ },
+ {
+  "id": "en-016",
+  "lang": "en",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "A",
+    "text": "Sorry the pictures are blurry, it was just a few of us, for my birthday."
+   }
+  ],
+  "who": "B",
+  "text": "Oh, you had a thing? No, no, it looks like it was really fun.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad",
+   "surprise",
+   "shame"
+  ],
+  "note": "finds out she was not invited"
+ },
+ {
+  "id": "en-017",
+  "lang": "en",
+  "category": "hidden_disappointment",
+  "context": [
+   {
+    "who": "B",
+    "text": "I've got my first gallery show on Friday, if you're around."
+   },
+   {
+    "who": "A",
+    "text": "No way, I'll totally be there."
+   },
+   {
+    "who": "A",
+    "text": "Hey, how was your weekend? I ended up just staying in Friday."
+   }
+  ],
+  "who": "B",
+  "text": "It was okay. Yeah, no, it was just a small thing anyway.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "friend forgot her show"
+ },
+ {
+  "id": "en-018",
+  "lang": "en",
+  "category": "hidden_disappointment",
+  "context": [],
+  "who": "A",
+  "text": "It's alright, I'll put the food away. I kind of figured people would be busy.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "sad"
+  ],
+  "note": "nobody came"
+ },
+ {
+  "id": "en-019",
+  "lang": "en",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "You have to sing at our wedding. Seriously, everyone wants you to."
+   }
+  ],
+  "who": "B",
+  "text": "Oh, um... I'd have to think about it. I don't really sing in front of people.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear",
+   "shame"
+  ],
+  "note": "hesitant to perform"
+ },
+ {
+  "id": "en-020",
+  "lang": "en",
+  "category": "polite_refusal",
+  "context": [
+   {
+    "who": "A",
+    "text": "Just come to one meeting on Thursday. This business completely changed my life."
+   }
+  ],
+  "who": "B",
+  "text": "Thursday, yeah... it's just a really busy week. And, uh, next week's not great either.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "fear",
+   "anger"
+  ],
+  "note": "dodges a sales pitch"
+ },
+ {
+  "id": "en-021",
+  "lang": "en",
+  "category": "polite_refusal",
+  "context": [],
+  "who": "A",
+  "text": "I'd rather not, if that's okay. I'm just not very comfortable being on camera.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear",
+   "shame"
+  ],
+  "note": "uncomfortable on camera"
+ },
+ {
+  "id": "en-022",
+  "lang": "en",
+  "category": "mixed",
+  "context": [],
+  "who": "A",
+  "text": "I'm so proud of him, I really am. I just wish his mum had been here to see it.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "sad"
+  ],
+  "note": "pride with grief"
+ },
+ {
+  "id": "en-023",
+  "lang": "en",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "A",
+    "text": "So the visa came through? You're actually moving?"
+   }
+  ],
+  "who": "B",
+  "text": "I know! I'm so excited, and I'm also kind of terrified, like, what am I even doing?",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "joy",
+   "fear"
+  ],
+  "note": "excited and scared"
+ },
+ {
+  "id": "en-024",
+  "lang": "en",
+  "category": "mixed",
+  "context": [
+   {
+    "who": "B",
+    "text": "Where have you been? I've been calling you for six hours!"
+   },
+   {
+    "who": "A",
+    "text": "My phone died on the bus. I wanted to surprise you. Look, I'm home a week early!"
+   }
+  ],
+  "who": "B",
+  "text": "You idiot, I was about to ring the police! Oh, come here. I missed you so much.",
+  "polarity": "mixed",
+  "irony": false,
+  "families": [
+   "anger",
+   "joy",
+   "fear"
+  ],
+  "note": "angry worry turning to joy"
+ },
+ {
+  "id": "en-025",
+  "lang": "en",
+  "category": "implicit_anger",
+  "context": [],
+  "who": "A",
+  "text": "No, listen. You said Friday, then you said Monday, and now it's Wednesday. When am I getting my deposit back?",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "tenant fed up with stalling"
+ },
+ {
+  "id": "en-026",
+  "lang": "en",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "A",
+    "text": "Can you take the notes again today? You're so quick at it."
+   }
+  ],
+  "who": "B",
+  "text": "Why is it always me? There are six other people on this call.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "resents always getting the chore"
+ },
+ {
+  "id": "en-027",
+  "lang": "en",
+  "category": "implicit_anger",
+  "context": [
+   {
+    "who": "A",
+    "text": "Hey, relax, it's only a little scratch."
+   }
+  ],
+  "who": "B",
+  "text": "Don't tell me to relax. You backed into it while you were looking at your phone.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "anger"
+  ],
+  "note": "car damaged by carelessness"
+ },
+ {
+  "id": "en-028",
+  "lang": "en",
+  "category": "anxiety",
+  "context": [
+   {
+    "who": "A",
+    "text": "There's a meeting on your calendar tomorrow, just you, the boss, and HR."
+   }
+  ],
+  "who": "B",
+  "text": "Did she say what it's about? Like, did she sound normal?",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ],
+  "note": "fears losing the job"
+ },
+ {
+  "id": "en-029",
+  "lang": "en",
+  "category": "anxiety",
+  "context": [],
+  "who": "A",
+  "text": "I've checked it like ten times, and I still keep thinking I sent it to the wrong account.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "fear"
+  ],
+  "note": "nagging worry about a transfer"
+ },
+ {
+  "id": "en-030",
+  "lang": "en",
+  "category": "embarrassment",
+  "context": [],
+  "who": "A",
+  "text": "Oh no. I've been calling you by the wrong name this whole time, haven't I?",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame"
+  ],
+  "note": "realises the wrong name"
+ },
+ {
+  "id": "en-031",
+  "lang": "en",
+  "category": "embarrassment",
+  "context": [
+   {
+    "who": "A",
+    "text": "She went and cried in the bathroom after what you said about her haircut."
+   }
+  ],
+  "who": "B",
+  "text": "I didn't mean it like that. I should've just kept my mouth shut.",
+  "polarity": "negative",
+  "irony": false,
+  "families": [
+   "shame",
+   "sad"
+  ],
+  "note": "regrets a hurtful remark"
+ },
+ {
+  "id": "en-032",
+  "lang": "en",
+  "category": "warmth",
+  "context": [],
+  "who": "A",
+  "text": "She took her first steps today. Right across the kitchen, straight to me.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy"
+  ],
+  "note": "parent's joy"
+ },
+ {
+  "id": "en-033",
+  "lang": "en",
+  "category": "warmth",
+  "context": [
+   {
+    "who": "A",
+    "text": "They found your dog. He's at the shelter on the hill, and he's totally fine."
+   }
+  ],
+  "who": "B",
+  "text": "He's fine? You're sure? Okay. Okay, I'm getting my keys, I'm coming to get him.",
+  "polarity": "positive",
+  "irony": false,
+  "families": [
+   "joy",
+   "surprise"
+  ],
+  "note": "relief at the dog being found"
+ },
+ {
+  "id": "en-034",
+  "lang": "en",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "My sister's furious with her landlord, she's been emailing him all week. I've never met the guy.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: reports sister's anger"
+ },
+ {
+  "id": "en-035",
+  "lang": "en",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "You went quiet. Are you mad at me?"
+   }
+  ],
+  "who": "B",
+  "text": "No, I'm not mad, I was just on another call. What did you need?",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: plain denial of anger"
+ },
+ {
+  "id": "en-036",
+  "lang": "en",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "The app crashes on launch if you deny the location permission, so I added a check for that.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: technical 'crash'"
+ },
+ {
+  "id": "en-037",
+  "lang": "en",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "Which train are we getting?"
+   }
+  ],
+  "who": "B",
+  "text": "The ten fifteen's cancelled, so it's the ten forty-five, platform six.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: factual cancellation"
+ },
+ {
+  "id": "en-038",
+  "lang": "en",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "What happened over at table nine?"
+   }
+  ],
+  "who": "B",
+  "text": "The guy goes, this is the worst meal I've ever had, and then the manager took it off the bill.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: quotes a customer's complaint"
+ },
+ {
+  "id": "en-039",
+  "lang": "en",
+  "category": "neutral",
+  "context": [],
+  "who": "A",
+  "text": "Why does this one come with two keys? Is one of them for the outside gate?",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "trap: plain why-question"
+ },
+ {
+  "id": "en-040",
+  "lang": "en",
+  "category": "neutral",
+  "context": [
+   {
+    "who": "A",
+    "text": "Where do you want these boxes?"
+   }
+  ],
+  "who": "B",
+  "text": "Just by the door is fine, and the big one goes upstairs.",
+  "polarity": "neutral",
+  "irony": false,
+  "families": [],
+  "note": "moving logistics"
+ }
+]

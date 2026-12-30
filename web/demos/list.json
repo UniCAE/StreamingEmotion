@@ -1,0 +1,389 @@
+[
+ {
+  "id": "heart",
+  "title": {
+   "zh": "你伤了我的心",
+   "en": "You broke my heart"
+  },
+  "look": {
+   "zh": "脸、声音和话都在用力",
+   "en": "Face, voice and words all push the same way"
+  },
+  "level": 1,
+  "seconds": 13.5,
+  "source": "Tears of Steel, Blender Foundation",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm.1080p.vp9.webm",
+   "at": 381.5
+  },
+  "cover": 6
+ },
+ {
+  "id": "fortune",
+  "title": {
+   "zh": "算出一笔横财",
+   "en": "Counting a fortune"
+  },
+  "look": {
+   "zh": "越算越高兴，最后笑到倒下",
+   "en": "He gets happier with every sum, then falls over laughing"
+  },
+  "level": 1,
+  "seconds": 22.5,
+  "source": {
+   "zh": "《乌鸦与麻雀》1949",
+   "en": "Crows and Sparrows, 1949"
+  },
+  "license": "公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:1080P高清修复《乌鸦与麻雀》1949年_中国经典老电影.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/1080P%E9%AB%98%E6%B8%85%E4%BF%AE%E5%A4%8D%E3%80%8A%E4%B9%8C%E9%B8%A6%E4%B8%8E%E9%BA%BB%E9%9B%80%E3%80%8B1949%E5%B9%B4_%E4%B8%AD%E5%9B%BD%E7%BB%8F%E5%85%B8%E8%80%81%E7%94%B5%E5%BD%B1.webm",
+   "at": 3149.5
+  }
+ },
+ {
+  "id": "surprise",
+  "title": {
+   "zh": "一句话都没说",
+   "en": "Not a word spoken"
+  },
+  "look": {
+   "zh": "没有声音，只看脸怎么变",
+   "en": "No sound at all. Watch the face change"
+  },
+  "level": 1,
+  "seconds": 11.4,
+  "source": "Mixkit 46379",
+  "license": "Mixkit Free License",
+  "page": "https://mixkit.co/license/",
+  "cut": {
+   "url": "https://assets.mixkit.co/videos/46379/46379-720.mp4",
+   "at": 0
+  }
+ },
+ {
+  "id": "beg",
+  "title": {
+   "zh": "求您别把她带走",
+   "en": "Please don't take her away"
+  },
+  "look": {
+   "zh": "一句比一句急，从讲道理到恳求",
+   "en": "Each line more desperate, from reasoning to begging"
+  },
+  "level": 1,
+  "seconds": 41,
+  "source": {
+   "zh": "《断肠记》1941",
+   "en": "Penny Serenade, 1941"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Penny_Serenade_(1941)_by_George_Stevens.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Penny_Serenade_%281941%29_by_George_Stevens.webm",
+   "at": 5471.6
+  },
+  "cover": 20
+ },
+ {
+  "id": "bullied",
+  "title": {
+   "zh": "你们都欺负我",
+   "en": "Everybody's bullying me"
+  },
+  "look": {
+   "zh": "从慌乱到委屈，再到顶回去",
+   "en": "Panic, then hurt, then she snaps back"
+  },
+  "level": 1,
+  "seconds": 37.5,
+  "source": {
+   "zh": "《谜中谜》1963",
+   "en": "Charade, 1963"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Charade_(Stanley_Donen,_1963).webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Charade_%28Stanley_Donen%2C_1963%29.webm/Charade_%28Stanley_Donen%2C_1963%29.webm.1080p.vp9.webm",
+   "at": 1928
+  },
+  "cover": 26
+ },
+ {
+  "id": "sigh",
+  "title": {
+   "zh": "老先生叹了口气",
+   "en": "The old man sighs"
+  },
+  "look": {
+   "zh": "听他叹气的地方，话里没有情绪词",
+   "en": "Listen for the sigh. He never names a feeling"
+  },
+  "level": 2,
+  "seconds": 47.5,
+  "source": {
+   "zh": "《乌鸦与麻雀》1949",
+   "en": "Crows and Sparrows, 1949"
+  },
+  "license": "公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:1080P高清修复《乌鸦与麻雀》1949年_中国经典老电影.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/1080P%E9%AB%98%E6%B8%85%E4%BF%AE%E5%A4%8D%E3%80%8A%E4%B9%8C%E9%B8%A6%E4%B8%8E%E9%BA%BB%E9%9B%80%E3%80%8B1949%E5%B9%B4_%E4%B8%AD%E5%9B%BD%E7%BB%8F%E5%85%B8%E8%80%81%E7%94%B5%E5%BD%B1.webm",
+   "at": 786.5
+  }
+ },
+ {
+  "id": "quarrel",
+  "title": {
+   "zh": "又不搬了？",
+   "en": "Not moving after all?"
+  },
+  "look": {
+   "zh": "一句顶一句，火气是怎么上来的",
+   "en": "Each line answers back and the temper builds"
+  },
+  "level": 2,
+  "seconds": 42.5,
+  "source": {
+   "zh": "《乌鸦与麻雀》1949",
+   "en": "Crows and Sparrows, 1949"
+  },
+  "license": "公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:1080P高清修复《乌鸦与麻雀》1949年_中国经典老电影.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/1080P%E9%AB%98%E6%B8%85%E4%BF%AE%E5%A4%8D%E3%80%8A%E4%B9%8C%E9%B8%A6%E4%B8%8E%E9%BA%BB%E9%9B%80%E3%80%8B1949%E5%B9%B4_%E4%B8%AD%E5%9B%BD%E7%BB%8F%E5%85%B8%E8%80%81%E7%94%B5%E5%BD%B1.webm",
+   "at": 3373.5
+  }
+ },
+ {
+  "id": "robot",
+  "title": {
+   "zh": "承认你怕我的手",
+   "en": "Admit my hand scares you"
+  },
+  "look": {
+   "zh": "嘴上说没事，后来改了口",
+   "en": "He denies it, then gives in"
+  },
+  "level": 2,
+  "seconds": 24,
+  "source": "Tears of Steel, Blender Foundation",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm.1080p.vp9.webm",
+   "at": 22.8
+  }
+ },
+ {
+  "id": "laptop",
+  "title": {
+   "zh": "对着电脑发愁",
+   "en": "Stuck at the laptop"
+  },
+  "look": {
+   "zh": "没有声音，看眉毛和视线",
+   "en": "No sound. Watch the brows and the gaze"
+  },
+  "level": 2,
+  "seconds": 15,
+  "source": "Mixkit 25575",
+  "license": "Mixkit Free License",
+  "page": "https://mixkit.co/license/",
+  "cut": {
+   "url": "https://assets.mixkit.co/videos/25575/25575-1080.mp4",
+   "at": 0
+  }
+ },
+ {
+  "id": "punch",
+  "title": {
+   "zh": "想挨一拳吗",
+   "en": "How about a punch in the nose?"
+  },
+  "look": {
+   "zh": "话是狠话，两个人各怕各的",
+   "en": "Tough talk from two worried people"
+  },
+  "level": 2,
+  "seconds": 33.5,
+  "source": {
+   "zh": "《谜中谜》1963",
+   "en": "Charade, 1963"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Charade_(Stanley_Donen,_1963).webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Charade_%28Stanley_Donen%2C_1963%29.webm/Charade_%28Stanley_Donen%2C_1963%29.webm.1080p.vp9.webm",
+   "at": 2010
+  },
+  "cover": 24
+ },
+ {
+  "id": "lied",
+  "title": {
+   "zh": "你也骗了我",
+   "en": "You lied to me too"
+  },
+  "look": {
+   "zh": "电话两头，一个在解释，一个已经不信了",
+   "en": "One explains, the other has stopped believing"
+  },
+  "level": 2,
+  "seconds": 37,
+  "source": {
+   "zh": "《谜中谜》1963",
+   "en": "Charade, 1963"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Charade_(Stanley_Donen,_1963).webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Charade_%28Stanley_Donen%2C_1963%29.webm/Charade_%28Stanley_Donen%2C_1963%29.webm.1080p.vp9.webm",
+   "at": 3058
+  },
+  "cover": 22
+ },
+ {
+  "id": "tears",
+  "title": {
+   "zh": "答应我别说谎",
+   "en": "Promise you will never lie"
+  },
+  "look": {
+   "zh": "眼泪还没干，话已经很轻",
+   "en": "Tears still wet, voice very quiet"
+  },
+  "level": 2,
+  "seconds": 28,
+  "source": {
+   "zh": "《谜中谜》1963",
+   "en": "Charade, 1963"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Charade_(Stanley_Donen,_1963).webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Charade_%28Stanley_Donen%2C_1963%29.webm/Charade_%28Stanley_Donen%2C_1963%29.webm.1080p.vp9.webm",
+   "at": 2394.5
+  },
+  "cover": 10
+ },
+ {
+  "id": "sign",
+  "title": {
+   "zh": "这个字签不签",
+   "en": "To sign or not to sign"
+  },
+  "look": {
+   "zh": "他说同意，但一直在绕",
+   "en": "He agrees, but keeps going around it"
+  },
+  "level": 3,
+  "seconds": 35,
+  "source": {
+   "zh": "《乌鸦与麻雀》1949",
+   "en": "Crows and Sparrows, 1949"
+  },
+  "license": "公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:1080P高清修复《乌鸦与麻雀》1949年_中国经典老电影.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/1080P%E9%AB%98%E6%B8%85%E4%BF%AE%E5%A4%8D%E3%80%8A%E4%B9%8C%E9%B8%A6%E4%B8%8E%E9%BA%BB%E9%9B%80%E3%80%8B1949%E5%B9%B4_%E4%B8%AD%E5%9B%BD%E7%BB%8F%E5%85%B8%E8%80%81%E7%94%B5%E5%BD%B1.webm",
+   "at": 1316.5
+  }
+ },
+ {
+  "id": "distance",
+  "title": {
+   "zh": "结婚八年",
+   "en": "Eight years married"
+  },
+  "look": {
+   "zh": "语气很平，话却很重",
+   "en": "A flat voice carrying heavy words"
+  },
+  "level": 3,
+  "seconds": 38,
+  "source": {
+   "zh": "《小城之春》1948",
+   "en": "Spring in a Small Town, 1948"
+  },
+  "license": "公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:《小城之春》1948年.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E3%80%8A%E5%B0%8F%E5%9F%8E%E4%B9%8B%E6%98%A5%E3%80%8B1948%E5%B9%B4.webm",
+   "crop": true,
+   "at": 551
+  },
+  "cover": 20
+ },
+ {
+  "id": "alone",
+  "title": {
+   "zh": "每晚一个人走回去",
+   "en": "Walking home alone"
+  },
+  "look": {
+   "zh": "停顿和呼吸比话多",
+   "en": "More pauses and breaths than words"
+  },
+  "level": 3,
+  "seconds": 31.5,
+  "source": "GOLDFISH 2016, Christina Xing",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GOLDFISH_(2016)_-_Short_Film.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/GOLDFISH_%282016%29_-_Short_Film.webm",
+   "crop": true,
+   "at": 833
+  }
+ },
+ {
+  "id": "loathsome",
+  "title": {
+   "zh": "你真好，好得讨厌",
+   "en": "Wonderful, in a loathsome way"
+  },
+  "look": {
+   "zh": "夸人的话，听着像在骂",
+   "en": "It sounds like praise and is not"
+  },
+  "level": 3,
+  "seconds": 42,
+  "source": {
+   "zh": "《女友礼拜五》1940",
+   "en": "His Girl Friday, 1940"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday.webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/His_Girl_Friday.webm",
+   "at": 396
+  },
+  "cover": 14
+ },
+ {
+  "id": "joke",
+  "title": {
+   "zh": "我害怕，但先开个玩笑",
+   "en": "Scared, so she jokes"
+  },
+  "look": {
+   "zh": "她说完害怕，马上换成玩笑",
+   "en": "She admits fear, then covers it with a joke"
+  },
+  "level": 3,
+  "seconds": 33.5,
+  "source": {
+   "zh": "《谜中谜》1963",
+   "en": "Charade, 1963"
+  },
+  "license": "美国公有领域",
+  "page": "https://commons.wikimedia.org/wiki/File:Charade_(Stanley_Donen,_1963).webm",
+  "cut": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Charade_%28Stanley_Donen%2C_1963%29.webm/Charade_%28Stanley_Donen%2C_1963%29.webm.1080p.vp9.webm",
+   "at": 4236
+  },
+  "cover": 5
+ }
+]

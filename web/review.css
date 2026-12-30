@@ -1,0 +1,28 @@
+.filters{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.filters button{font-size:13px;background:var(--fill);border-radius:8px;padding:6px 10px}
+#journal input[type=text],#journal select{font-size:14px;background:#fff;border-radius:8px;border:1px solid #c6cbc8;padding:7px;min-width:0}
+#journal{width:min(1260px,96vw);max-width:96vw;max-height:96dvh;overflow:auto;padding:22px;background:#fff}
+#journal h2{font-size:19px}
+#journal .tools{margin:10px 0}
+#journal .filters button:hover,#journal .on,#journal #makeMovie,#journal #applyCue{background:var(--ink);color:white}
+#journal .filters label{display:flex;align-items:center;gap:2px;font-size:13px}
+#filenameHint{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:220px;color:var(--muted)}
+.reviewGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,31%);gap:22px}
+#poster{width:100%;max-height:52vh;object-fit:contain;display:block;border-radius:12px;background:var(--fill)}
+.reviewControl{display:flex;align-items:center;gap:8px;padding-top:10px}
+.reviewControl input{min-width:0;flex:1}
+.reviewControl b{font-size:13px;font-variant-numeric:tabular-nums}
+.reviewControl button{background:var(--fill);border-radius:6px;padding:5px 10px;font-size:14px}
+#closeWords{display:flex;align-items:center;flex-wrap:wrap;margin-top:10px;gap:3px;min-height:28px}
+#closeWords button{font-size:14px;padding:3px 5px;border-radius:6px}
+#liveNote,#journal #reviewStatus{min-height:22px;font-size:13px;margin:6px 0;color:var(--soft)}
+#journal aside{min-width:0}
+#cueList{margin-top:10px;max-height:26vh;overflow:auto;font-variant-numeric:tabular-nums}
+#cueList button{width:100%;justify-content:start;padding:9px 10px;font-size:13px;border-radius:6px;border-bottom:1px solid var(--line);text-align:left}
+#cueList button:not(.on):hover,#closeWords button:not(.on):hover{background:var(--fill)}
+#inspectCue{white-space:pre-line;overflow-wrap:anywhere;line-height:1.7;font-size:13px;max-height:23vh;overflow:auto;background:var(--fill);margin-block:12px;padding:12px;border-radius:10px}
+#correct>input{width:100%}
+.edits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.edits label{color:var(--muted);font-size:12px}
+.edits input{width:100%;margin-top:5px;border:1px solid #c6cbc8;border-radius:7px;padding:5px}
+@media(max-width:890px){.reviewGrid{grid-template-columns:minmax(0,1fr)}#journal{padding:14px}#journal .filters button{font-size:12px;padding:6px}#journal .filters{gap:4px}}
