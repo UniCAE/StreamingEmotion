@@ -53,8 +53,8 @@
 
 | | |
 |:-:|:-:|
-| <img src="images/hurt.webp" alt="你们都欺负我"><br><sub>你们都欺负我</sub> | <img src="images/lonely.webp" alt="每晚一个人走回去"><br><sub>每晚一个人走回去</sub> |
-| <img src="images/afraid.webp" alt="我害怕，但先开个玩笑"><br><sub>我害怕，但先开个玩笑</sub> | <img src="images/heartbroken.webp" alt="你伤了我的心"><br><sub>你伤了我的心</sub> |
+| <img src="images/hurt.webp" width="420" alt="你们都欺负我"><br><sub>你们都欺负我</sub> | <img src="images/lonely.webp" width="420" alt="每晚一个人走回去"><br><sub>每晚一个人走回去</sub> |
+| <img src="images/afraid.webp" width="420" alt="我害怕，但先开个玩笑"><br><sub>我害怕，但先开个玩笑</sub> | <img src="images/heartbroken.webp" width="420" alt="你伤了我的心"><br><sub>你伤了我的心</sub> |
 
 仓库自带十段示例，从一眼就能看出来的，到要仔细听的。在首页点一段就能看，也可以拖入自己的视频，或者打开摄像头。
 
@@ -130,17 +130,7 @@ cd StreamingEmotion
 
 ## 工作原理
 
-```mermaid
-flowchart LR
-  V([画面]) --> F[表情<br/>关键点、表情模型]
-  V --> B[动作<br/>姿态、手、头]
-  A([声音]) --> T[语气<br/>音高、语速、emotion2vec+]
-  A --> N[叹气、笑声]
-  A --> S[实时转写<br/>区分说话人]
-  S --> L[语言<br/>Qwen3-4B + 前文]
-  F & B & T & N & L --> C{{合并}}
-  C --> R([情绪、原因、依据])
-```
+<p align="center"><img src="images/how.zh-CN.svg" width="100%" alt="工作原理：画面得到表情和动作，声音得到语气、叹气笑声和转写，转写连同前文交给语言模型，最后合并成情绪、原因和依据"></p>
 
 - **视觉部分在浏览器里运行，**放在 Web Worker 中，画面不用等模型。语音和语言由本机的一个 Python 小服务处理。
 - **先看事情，再看情绪。** 语言模型先判断这件事对说话人是好是坏，再判断真正想说什么，最后才给出情绪。坏事配上夸奖，就是反话，这是从事实看出来的，不靠措辞。

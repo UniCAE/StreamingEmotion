@@ -51,8 +51,8 @@ Face, gesture, tone of voice and words, read together, live, on your own Mac.</p
 
 | | |
 |:-:|:-:|
-| <img src="docs/images/hurt.webp" alt="Everybody's bullying me"><br><sub>"Everybody's bullying me"</sub> | <img src="docs/images/lonely.webp" alt="Walking home alone"><br><sub>Walking home alone</sub> |
-| <img src="docs/images/afraid.webp" alt="Any minute now we could be assassinated"><br><sub>"Any minute now we could be assassinated"</sub> | <img src="docs/images/heartbroken.webp" alt="You broke my heart"><br><sub>"You broke my heart"</sub> |
+| <img src="docs/images/hurt.webp" width="420" alt="Everybody's bullying me"><br><sub>"Everybody's bullying me"</sub> | <img src="docs/images/lonely.webp" width="420" alt="Walking home alone"><br><sub>Walking home alone</sub> |
+| <img src="docs/images/afraid.webp" width="420" alt="Any minute now we could be assassinated"><br><sub>"Any minute now we could be assassinated"</sub> | <img src="docs/images/heartbroken.webp" width="420" alt="You broke my heart"><br><sub>"You broke my heart"</sub> |
 
 Ten clips come with the repository, from the obvious to the easily missed. Click one on the start page, drop in your own video, or turn on the camera.
 
@@ -124,17 +124,7 @@ The list also knows five scenes from *Crows and Sparrows* (1949) and *Spring in 
 
 ## How it works
 
-```mermaid
-flowchart LR
-  V([Video]) --> F[Face<br/>landmarks, expression]
-  V --> B[Body<br/>pose, hands, head]
-  A([Sound]) --> T[Voice<br/>pitch, pace, emotion2vec+]
-  A --> N[Sighs, laughter]
-  A --> S[Live transcript,<br/>speakers]
-  S --> L[Language<br/>Qwen3-4B + earlier turns]
-  F & B & T & N & L --> C{{Combine}}
-  C --> R([Feeling, reason, evidence])
-```
+<p align="center"><img src="docs/images/how.svg" width="100%" alt="How it works: video gives face and body, sound gives voice, sighs and a transcript, the transcript goes to the language model with earlier turns, and all five are combined into a feeling with its reason, evidence and doubt"></p>
 
 - **Vision runs in the browser,** in Web Workers, so the picture never waits for a model. Speech and language run in a small local Python service.
 - **Facts first, then feeling.** The language model decides whether things went well or badly for the speaker, then what they are getting at, then the emotion. Praise for something bad comes out as sarcasm because of the facts, not the wording.

@@ -53,8 +53,8 @@ Rostro, gestos, tono de voz y palabras, leídos a la vez, en directo y en tu pro
 
 | | |
 |:-:|:-:|
-| <img src="images/hurt.webp" alt="Pánico, luego dolor, y al final contraataca"><br><sub>Pánico, luego dolor, y al final contraataca</sub> | <img src="images/lonely.webp" alt="Más pausas y respiraciones que palabras"><br><sub>Más pausas y respiraciones que palabras</sub> |
-| <img src="images/afraid.webp" alt="Admite el miedo y lo tapa con una broma"><br><sub>Admite el miedo y lo tapa con una broma</sub> | <img src="images/heartbroken.webp" alt="Rostro, voz y palabras empujan en la misma dirección"><br><sub>Rostro, voz y palabras empujan en la misma dirección</sub> |
+| <img src="images/hurt.webp" width="420" alt="Pánico, luego dolor, y al final contraataca"><br><sub>Pánico, luego dolor, y al final contraataca</sub> | <img src="images/lonely.webp" width="420" alt="Más pausas y respiraciones que palabras"><br><sub>Más pausas y respiraciones que palabras</sub> |
+| <img src="images/afraid.webp" width="420" alt="Admite el miedo y lo tapa con una broma"><br><sub>Admite el miedo y lo tapa con una broma</sub> | <img src="images/heartbroken.webp" width="420" alt="Rostro, voz y palabras empujan en la misma dirección"><br><sub>Rostro, voz y palabras empujan en la misma dirección</sub> |
 
 El repositorio incluye diez clips, de lo evidente a lo que casi pasa desapercibido. Elige uno en la página de inicio, arrastra tu propio vídeo o activa la cámara.
 
@@ -130,17 +130,7 @@ La lista también incluye cinco escenas de *Cuervos y gorriones* (1949) y *Prima
 
 ## Cómo funciona
 
-```mermaid
-flowchart LR
-  V([Video]) --> F[Face<br/>landmarks, expression]
-  V --> B[Body<br/>pose, hands, head]
-  A([Sound]) --> T[Voice<br/>pitch, pace, emotion2vec+]
-  A --> N[Sighs, laughter]
-  A --> S[Live transcript,<br/>speakers]
-  S --> L[Language<br/>Qwen3-4B + earlier turns]
-  F & B & T & N & L --> C{{Combine}}
-  C --> R([Feeling, reason, evidence])
-```
+<p align="center"><img src="images/how.svg" width="100%" alt="How it works: video gives face and body, sound gives voice, sighs and a transcript, the transcript goes to the language model with earlier turns, and all five are combined into a feeling with its reason, evidence and doubt"></p>
 
 - **La visión se ejecuta en el navegador,** en Web Workers, para que la imagen nunca espere a un modelo. La voz y el lenguaje corren en un pequeño servicio local de Python.
 - **Primero los hechos, luego la emoción.** El modelo de lenguaje decide si las cosas fueron bien o mal para quien habla, después qué quiere decir y por último la emoción. Elogiar algo malo resulta sarcasmo por los hechos, no por las palabras.

@@ -53,8 +53,8 @@
 
 | | |
 |:-:|:-:|
-| <img src="images/hurt.webp" alt="당황하고, 상처받고, 끝내 맞받아친다"><br><sub>당황하고, 상처받고, 끝내 맞받아친다</sub> | <img src="images/lonely.webp" alt="말보다 멈춤과 숨소리가 많다"><br><sub>말보다 멈춤과 숨소리가 많다</sub> |
-| <img src="images/afraid.webp" alt="무섭다고 말하고는 곧 농담으로 덮는다"><br><sub>무섭다고 말하고는 곧 농담으로 덮는다</sub> | <img src="images/heartbroken.webp" alt="얼굴, 목소리, 말이 모두 강하다"><br><sub>얼굴, 목소리, 말이 모두 강하다</sub> |
+| <img src="images/hurt.webp" width="420" alt="당황하고, 상처받고, 끝내 맞받아친다"><br><sub>당황하고, 상처받고, 끝내 맞받아친다</sub> | <img src="images/lonely.webp" width="420" alt="말보다 멈춤과 숨소리가 많다"><br><sub>말보다 멈춤과 숨소리가 많다</sub> |
+| <img src="images/afraid.webp" width="420" alt="무섭다고 말하고는 곧 농담으로 덮는다"><br><sub>무섭다고 말하고는 곧 농담으로 덮는다</sub> | <img src="images/heartbroken.webp" width="420" alt="얼굴, 목소리, 말이 모두 강하다"><br><sub>얼굴, 목소리, 말이 모두 강하다</sub> |
 
 한눈에 보이는 것부터 귀 기울여야 알 수 있는 것까지 클립 10개가 들어 있습니다. 시작 화면에서 고르거나, 내 영상을 넣거나, 카메라를 켜세요.
 
@@ -130,17 +130,7 @@ Apple Silicon에서만 개발하고 시험했습니다. 로컬 언어 모델은 
 
 ## 작동 방식
 
-```mermaid
-flowchart LR
-  V([Video]) --> F[Face<br/>landmarks, expression]
-  V --> B[Body<br/>pose, hands, head]
-  A([Sound]) --> T[Voice<br/>pitch, pace, emotion2vec+]
-  A --> N[Sighs, laughter]
-  A --> S[Live transcript,<br/>speakers]
-  S --> L[Language<br/>Qwen3-4B + earlier turns]
-  F & B & T & N & L --> C{{Combine}}
-  C --> R([Feeling, reason, evidence])
-```
+<p align="center"><img src="images/how.svg" width="100%" alt="How it works: video gives face and body, sound gives voice, sighs and a transcript, the transcript goes to the language model with earlier turns, and all five are combined into a feeling with its reason, evidence and doubt"></p>
 
 - **영상 처리는 브라우저에서 합니다.** Web Worker에서 돌아가므로 화면이 모델을 기다리지 않습니다. 음성과 언어는 내 컴퓨터의 작은 Python 서비스가 맡습니다.
 - **사실이 먼저, 감정은 그다음.** 언어 모델은 말하는 사람에게 좋은 일인지 나쁜 일인지 먼저 정하고, 진짜 하려는 말을 짚은 뒤 감정을 고릅니다. 나쁜 일을 칭찬하면 표현이 아니라 사실 때문에 비꼬는 말로 판단합니다.

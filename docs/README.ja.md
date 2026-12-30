@@ -53,8 +53,8 @@
 
 | | |
 |:-:|:-:|
-| <img src="images/hurt.webp" alt="うろたえ、傷つき、最後に言い返す"><br><sub>うろたえ、傷つき、最後に言い返す</sub> | <img src="images/lonely.webp" alt="言葉より、間と息づかいが多い"><br><sub>言葉より、間と息づかいが多い</sub> |
-| <img src="images/afraid.webp" alt="怖いと認め、すぐ冗談で隠す"><br><sub>怖いと認め、すぐ冗談で隠す</sub> | <img src="images/heartbroken.webp" alt="顔、声、言葉がそろって強い"><br><sub>顔、声、言葉がそろって強い</sub> |
+| <img src="images/hurt.webp" width="420" alt="うろたえ、傷つき、最後に言い返す"><br><sub>うろたえ、傷つき、最後に言い返す</sub> | <img src="images/lonely.webp" width="420" alt="言葉より、間と息づかいが多い"><br><sub>言葉より、間と息づかいが多い</sub> |
+| <img src="images/afraid.webp" width="420" alt="怖いと認め、すぐ冗談で隠す"><br><sub>怖いと認め、すぐ冗談で隠す</sub> | <img src="images/heartbroken.webp" width="420" alt="顔、声、言葉がそろって強い"><br><sub>顔、声、言葉がそろって強い</sub> |
 
 10 本のクリップが付属しています。分かりやすいものから、よく聞かないと気づかないものまであります。開始画面で選ぶか、自分の動画を入れるか、カメラを使ってください。
 
@@ -130,17 +130,7 @@ cd StreamingEmotion
 
 ## しくみ
 
-```mermaid
-flowchart LR
-  V([Video]) --> F[Face<br/>landmarks, expression]
-  V --> B[Body<br/>pose, hands, head]
-  A([Sound]) --> T[Voice<br/>pitch, pace, emotion2vec+]
-  A --> N[Sighs, laughter]
-  A --> S[Live transcript,<br/>speakers]
-  S --> L[Language<br/>Qwen3-4B + earlier turns]
-  F & B & T & N & L --> C{{Combine}}
-  C --> R([Feeling, reason, evidence])
-```
+<p align="center"><img src="images/how.svg" width="100%" alt="How it works: video gives face and body, sound gives voice, sighs and a transcript, the transcript goes to the language model with earlier turns, and all five are combined into a feeling with its reason, evidence and doubt"></p>
 
 - **映像の処理はブラウザ内で動きます。** Web Worker を使うので、映像がモデルを待つことはありません。音声と言語は、手元で動く小さな Python サービスが受け持ちます。
 - **まず事実、次に感情。** 言語モデルは、話し手にとって良いことか悪いことかを決め、次に本当に言いたいこと、最後に感情を判断します。悪い出来事への賛辞は、言い回しではなく事実から皮肉と分かります。
